@@ -1,7 +1,7 @@
 Cheats können in den "Output" - Tab der IDE eingegeben werden.
 
 Bisher:
-/addItem <itemID>
+/addItem <itemID><br>
 /gotoRoom <roomID>
 /setGameState <state>
 /setTutorial <TRUE | FALSE>
