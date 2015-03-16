@@ -1,7 +1,7 @@
 Cheats können in den "Output" - Tab der IDE eingegeben werden.
 
-Bisher:
+Bisher:<br>
 /addItem <itemID><br>
-/gotoRoom <roomID>
-/setGameState <state>
-/setTutorial <TRUE | FALSE>
+/gotoRoom <roomID><br>
+/setGameState <state><br>
+/setTutorial <TRUE | FALSE><br>
