@@ -1,4 +1,4 @@
-Keys (Tastenkombinationen):<br><br>
+Keys (Tastenkombinationen):<br>
 
 <b>ESC</b> - Schließen von Dialogen und des Inventars<br>
 <b>I</b> - Öffnen und schließen des Inventars<br>
